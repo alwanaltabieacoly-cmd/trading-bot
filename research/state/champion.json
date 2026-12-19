@@ -13,7 +13,7 @@
     "promoted_at": "2026-10-19T23:46:19+00:00",
     "status": "initial_backtest_only",
     "note": "Chosen as the starting champion from the first run. Must confirm itself in live paper trading.",
-    "last_evaluated": "2026-12-19T00:34:46+00:00"
+    "last_evaluated": "2026-12-19T06:18:29+00:00"
   },
   "challenger": null,
   "history": [
@@ -1916,10 +1916,20 @@
       "challenger_proposed": false,
       "train_end": "2026-06-21",
       "holdout_start": "2026-06-22"
+    },
+    {
+      "at": "2026-12-19T06:18:29+00:00",
+      "n_candidates": 124,
+      "n_survivors": 0,
+      "best_id": "sma_trend_period100",
+      "best_holdout_cagr": 75.958,
+      "challenger_proposed": false,
+      "train_end": "2026-06-21",
+      "holdout_start": "2026-06-22"
     }
   ],
   "created": "2026-10-19T23:46:19+00:00",
-  "cumulative_candidates_tested": 23368,
-  "last_run": "2026-12-19T00:34:46+00:00",
-  "last_run_report": "2026-12-19_0034.json"
+  "cumulative_candidates_tested": 23492,
+  "last_run": "2026-12-19T06:18:29+00:00",
+  "last_run_report": "2026-12-19_0618.json"
 }
