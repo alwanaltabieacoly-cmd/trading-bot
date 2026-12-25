@@ -5,39 +5,39 @@
   "explore_next": [
     {
       "family": "sma_trend",
-      "median_holdout_cagr": 32.03,
+      "median_holdout_cagr": 32.13,
       "max_dsr": 0.2017,
       "mean_assets_positive": 8.54,
       "times_gate": 0,
-      "why": "median holdout 32.0%, best DSR 0.202, positive on 8.5/10 series"
+      "why": "median holdout 32.1%, best DSR 0.202, positive on 8.5/10 series"
     },
     {
       "family": "sma_trend_vol_filter",
-      "median_holdout_cagr": 23.02,
+      "median_holdout_cagr": 23.09,
       "max_dsr": 0.5035,
       "mean_assets_positive": 6.26,
       "times_gate": 0,
-      "why": "median holdout 23.0%, best DSR 0.503, positive on 6.3/10 series"
+      "why": "median holdout 23.1%, best DSR 0.503, positive on 6.3/10 series"
     },
     {
       "family": "sma_trend_efficiency",
-      "median_holdout_cagr": 22.71,
+      "median_holdout_cagr": 22.8,
       "max_dsr": 0.4113,
       "mean_assets_positive": 7.01,
       "times_gate": 0,
-      "why": "median holdout 22.7%, best DSR 0.411, positive on 7.0/10 series"
+      "why": "median holdout 22.8%, best DSR 0.411, positive on 7.0/10 series"
     },
     {
       "family": "ema_trend",
-      "median_holdout_cagr": 17.9,
+      "median_holdout_cagr": 18.05,
       "max_dsr": 0.1548,
       "mean_assets_positive": 6.58,
       "times_gate": 0,
-      "why": "median holdout 17.9%, best DSR 0.155, positive on 6.6/10 series"
+      "why": "median holdout 18.0%, best DSR 0.155, positive on 6.6/10 series"
     },
     {
       "family": "sma_trend_confirm",
-      "median_holdout_cagr": 15.46,
+      "median_holdout_cagr": 15.54,
       "max_dsr": 0.143,
       "mean_assets_positive": 6.42,
       "times_gate": 0,
@@ -45,15 +45,15 @@
     },
     {
       "family": "sma_trend_slope",
-      "median_holdout_cagr": 14.54,
+      "median_holdout_cagr": 14.58,
       "max_dsr": 0.1513,
       "mean_assets_positive": 5.51,
       "times_gate": 0,
-      "why": "median holdout 14.5%, best DSR 0.151, positive on 5.5/10 series"
+      "why": "median holdout 14.6%, best DSR 0.151, positive on 5.5/10 series"
     },
     {
       "family": "ema_trend_regime",
-      "median_holdout_cagr": 14.31,
+      "median_holdout_cagr": 14.32,
       "max_dsr": 0.1297,
       "mean_assets_positive": 4.44,
       "times_gate": 0,
@@ -61,7 +61,7 @@
     },
     {
       "family": "sma_trend_fast_slow",
-      "median_holdout_cagr": 13.36,
+      "median_holdout_cagr": 13.37,
       "max_dsr": 0.1874,
       "mean_assets_positive": 6.99,
       "times_gate": 0,
@@ -69,74 +69,6 @@
     }
   ],
   "history": [
-    {
-      "at": "2026-11-12T03:04:58+00:00",
-      "retired_families": [
-        "sma_trend_rsi_filter"
-      ],
-      "explore_next": [
-        {
-          "family": "sma_trend",
-          "median_holdout_cagr": 22.62,
-          "max_dsr": 0.2017,
-          "mean_assets_positive": 8.18,
-          "times_gate": 0,
-          "why": "median holdout 22.6%, best DSR 0.202, positive on 8.2/10 series"
-        },
-        {
-          "family": "sma_trend_vol_filter",
-          "median_holdout_cagr": 17.27,
-          "max_dsr": 0.5035,
-          "mean_assets_positive": 6.04,
-          "times_gate": 0,
-          "why": "median holdout 17.3%, best DSR 0.503, positive on 6.0/10 series"
-        },
-        {
-          "family": "sma_trend_efficiency",
-          "median_holdout_cagr": 15.81,
-          "max_dsr": 0.4113,
-          "mean_assets_positive": 6.74,
-          "times_gate": 0,
-          "why": "median holdout 15.8%, best DSR 0.411, positive on 6.7/10 series"
-        },
-        {
-          "family": "ema_trend",
-          "median_holdout_cagr": 13.01,
-          "max_dsr": 0.1548,
-          "mean_assets_positive": 6.29,
-          "times_gate": 0,
-          "why": "median holdout 13.0%, best DSR 0.155, positive on 6.3/10 series"
-        },
-        {
-          "family": "ema_trend_regime",
-          "median_holdout_cagr": 9.49,
-          "max_dsr": 0.1297,
-          "mean_assets_positive": 4.24,
-          "times_gate": 0,
-          "why": "median holdout 9.5%, best DSR 0.130, positive on 4.2/10 series"
-        },
-        {
-          "family": "sma_trend_fast_slow",
-          "median_holdout_cagr": 9.41,
-          "max_dsr": 0.1874,
-          "mean_assets_positive": 6.56,
-          "times_gate": 0,
-          "why": "median holdout 9.4%, best DSR 0.187, positive on 6.6/10 series"
-        },
-        {
-          "family": "sma_trend_slope",
-          "median_holdout_cagr": 8.33,
-          "max_dsr": 0.1513,
-          "mean_assets_positive": 5.03,
-          "times_gate": 0,
-          "why": "median holdout 8.3%, best DSR 0.151, positive on 5.0/10 series"
-        }
-      ],
-      "reasons": [
-        "RETIRE `sma_trend_rsi_filter`: median holdout CAGR -5.7% across 3 runs and 12 variants"
-      ],
-      "n_runs": 92
-    },
     {
       "at": "2026-11-12T11:20:57+00:00",
       "retired_families": [
@@ -9156,49 +9088,125 @@
         "RETIRE `sma_trend_rsi_filter`: median holdout CAGR -5.7% across 3 runs and 12 variants"
       ],
       "n_runs": 211
+    },
+    {
+      "at": "2026-12-25T06:09:18+00:00",
+      "retired_families": [
+        "sma_trend_rsi_filter"
+      ],
+      "explore_next": [
+        {
+          "family": "sma_trend",
+          "median_holdout_cagr": 32.13,
+          "max_dsr": 0.2017,
+          "mean_assets_positive": 8.54,
+          "times_gate": 0,
+          "why": "median holdout 32.1%, best DSR 0.202, positive on 8.5/10 series"
+        },
+        {
+          "family": "sma_trend_vol_filter",
+          "median_holdout_cagr": 23.09,
+          "max_dsr": 0.5035,
+          "mean_assets_positive": 6.26,
+          "times_gate": 0,
+          "why": "median holdout 23.1%, best DSR 0.503, positive on 6.3/10 series"
+        },
+        {
+          "family": "sma_trend_efficiency",
+          "median_holdout_cagr": 22.8,
+          "max_dsr": 0.4113,
+          "mean_assets_positive": 7.01,
+          "times_gate": 0,
+          "why": "median holdout 22.8%, best DSR 0.411, positive on 7.0/10 series"
+        },
+        {
+          "family": "ema_trend",
+          "median_holdout_cagr": 18.05,
+          "max_dsr": 0.1548,
+          "mean_assets_positive": 6.58,
+          "times_gate": 0,
+          "why": "median holdout 18.0%, best DSR 0.155, positive on 6.6/10 series"
+        },
+        {
+          "family": "sma_trend_confirm",
+          "median_holdout_cagr": 15.54,
+          "max_dsr": 0.143,
+          "mean_assets_positive": 6.42,
+          "times_gate": 0,
+          "why": "median holdout 15.5%, best DSR 0.143, positive on 6.4/10 series"
+        },
+        {
+          "family": "sma_trend_slope",
+          "median_holdout_cagr": 14.58,
+          "max_dsr": 0.1513,
+          "mean_assets_positive": 5.51,
+          "times_gate": 0,
+          "why": "median holdout 14.6%, best DSR 0.151, positive on 5.5/10 series"
+        },
+        {
+          "family": "ema_trend_regime",
+          "median_holdout_cagr": 14.32,
+          "max_dsr": 0.1297,
+          "mean_assets_positive": 4.44,
+          "times_gate": 0,
+          "why": "median holdout 14.3%, best DSR 0.130, positive on 4.4/10 series"
+        },
+        {
+          "family": "sma_trend_fast_slow",
+          "median_holdout_cagr": 13.37,
+          "max_dsr": 0.1874,
+          "mean_assets_positive": 6.99,
+          "times_gate": 0,
+          "why": "median holdout 13.4%, best DSR 0.187, positive on 7.0/10 series"
+        }
+      ],
+      "reasons": [
+        "RETIRE `sma_trend_rsi_filter`: median holdout CAGR -5.7% across 3 runs and 12 variants"
+      ],
+      "n_runs": 212
     }
   ],
   "last_decision": {
-    "at": "2026-12-24T23:31:17+00:00",
+    "at": "2026-12-25T06:09:18+00:00",
     "retired_families": [
       "sma_trend_rsi_filter"
     ],
     "explore_next": [
       {
         "family": "sma_trend",
-        "median_holdout_cagr": 32.03,
+        "median_holdout_cagr": 32.13,
         "max_dsr": 0.2017,
         "mean_assets_positive": 8.54,
         "times_gate": 0,
-        "why": "median holdout 32.0%, best DSR 0.202, positive on 8.5/10 series"
+        "why": "median holdout 32.1%, best DSR 0.202, positive on 8.5/10 series"
       },
       {
         "family": "sma_trend_vol_filter",
-        "median_holdout_cagr": 23.02,
+        "median_holdout_cagr": 23.09,
         "max_dsr": 0.5035,
         "mean_assets_positive": 6.26,
         "times_gate": 0,
-        "why": "median holdout 23.0%, best DSR 0.503, positive on 6.3/10 series"
+        "why": "median holdout 23.1%, best DSR 0.503, positive on 6.3/10 series"
       },
       {
         "family": "sma_trend_efficiency",
-        "median_holdout_cagr": 22.71,
+        "median_holdout_cagr": 22.8,
         "max_dsr": 0.4113,
         "mean_assets_positive": 7.01,
         "times_gate": 0,
-        "why": "median holdout 22.7%, best DSR 0.411, positive on 7.0/10 series"
+        "why": "median holdout 22.8%, best DSR 0.411, positive on 7.0/10 series"
       },
       {
         "family": "ema_trend",
-        "median_holdout_cagr": 17.9,
+        "median_holdout_cagr": 18.05,
         "max_dsr": 0.1548,
         "mean_assets_positive": 6.58,
         "times_gate": 0,
-        "why": "median holdout 17.9%, best DSR 0.155, positive on 6.6/10 series"
+        "why": "median holdout 18.0%, best DSR 0.155, positive on 6.6/10 series"
       },
       {
         "family": "sma_trend_confirm",
-        "median_holdout_cagr": 15.46,
+        "median_holdout_cagr": 15.54,
         "max_dsr": 0.143,
         "mean_assets_positive": 6.42,
         "times_gate": 0,
@@ -9206,15 +9214,15 @@
       },
       {
         "family": "sma_trend_slope",
-        "median_holdout_cagr": 14.54,
+        "median_holdout_cagr": 14.58,
         "max_dsr": 0.1513,
         "mean_assets_positive": 5.51,
         "times_gate": 0,
-        "why": "median holdout 14.5%, best DSR 0.151, positive on 5.5/10 series"
+        "why": "median holdout 14.6%, best DSR 0.151, positive on 5.5/10 series"
       },
       {
         "family": "ema_trend_regime",
-        "median_holdout_cagr": 14.31,
+        "median_holdout_cagr": 14.32,
         "max_dsr": 0.1297,
         "mean_assets_positive": 4.44,
         "times_gate": 0,
@@ -9222,7 +9230,7 @@
       },
       {
         "family": "sma_trend_fast_slow",
-        "median_holdout_cagr": 13.36,
+        "median_holdout_cagr": 13.37,
         "max_dsr": 0.1874,
         "mean_assets_positive": 6.99,
         "times_gate": 0,
@@ -9232,6 +9240,6 @@
     "reasons": [
       "RETIRE `sma_trend_rsi_filter`: median holdout CAGR -5.7% across 3 runs and 12 variants"
     ],
-    "n_runs": 211
+    "n_runs": 212
   }
 }
