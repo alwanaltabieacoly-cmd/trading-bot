@@ -1,13 +1,13 @@
 # Deep research report
 
-- Runs analysed: **233**
+- Runs analysed: **234**
 - Candidates per run: ~124
-- Cumulative candidates evaluated: **28,820**
-- Window: 2026-10-20 00:41:09+00:00 -> 2026-12-30 16:12:24+00:00
+- Cumulative candidates evaluated: **28,944**
+- Window: 2026-10-20 00:41:09+00:00 -> 2026-12-30 22:11:00+00:00
 
 ## Is the search actually working?
 
-- Train-vs-holdout rank correlation: **0.2704** (min 0.1681, max 0.4476, over 233 runs)
+- Train-vs-holdout rank correlation: **0.2707** (min 0.1681, max 0.4476, over 234 runs)
 - Verdict: **search is weakly informative**
 
 > A correlation near 0 means the backtest ranking carries no information about future performance - the search is noise. Above 0.3 means the search genuinely finds something.
@@ -16,32 +16,32 @@
 
 | family | mean holdout CAGR | median | mean DD | mean DSR | max DSR | times basic | times gate |
 |---|---|---|---|---|---|---|---|
-| `sma_trend` | 37.0% | 33.8% | -14.8% | 0.136 | 0.202 | 2554 | 0 |
-| `sma_trend_vol_filter` | 27.1% | 24.1% | -8.9% | 0.105 | 0.503 | 7179 | 0 |
-| `sma_trend_efficiency` | 25.5% | 23.7% | -12.7% | 0.217 | 0.411 | 3591 | 0 |
-| `ema_trend` | 22.3% | 19.8% | -13.8% | 0.105 | 0.155 | 1389 | 0 |
-| `sma_trend_confirm` | 18.1% | 17.0% | -14.5% | 0.085 | 0.143 | 1768 | 0 |
-| `ema_trend_regime` | 17.6% | 15.7% | -9.7% | 0.048 | 0.130 | 1633 | 0 |
-| `sma_trend_slope` | 16.8% | 15.4% | -12.6% | 0.094 | 0.151 | 2672 | 0 |
-| `sma_trend_fast_slow` | 16.5% | 13.9% | -15.4% | 0.110 | 0.187 | 2662 | 0 |
-| `donchian_trend` | 5.9% | 4.9% | -3.8% | 0.300 | 0.429 | 632 | 0 |
-| `donchian_trend_vol_filter` | 4.4% | 3.9% | -2.4% | 0.092 | 0.315 | 471 | 0 |
+| `sma_trend` | 37.1% | 33.9% | -14.8% | 0.136 | 0.202 | 2565 | 0 |
+| `sma_trend_vol_filter` | 27.1% | 24.1% | -8.9% | 0.105 | 0.503 | 7208 | 0 |
+| `sma_trend_efficiency` | 25.6% | 23.8% | -12.7% | 0.217 | 0.411 | 3607 | 0 |
+| `ema_trend` | 22.4% | 19.9% | -13.8% | 0.105 | 0.155 | 1395 | 0 |
+| `sma_trend_confirm` | 18.2% | 17.1% | -14.5% | 0.085 | 0.143 | 1776 | 0 |
+| `ema_trend_regime` | 17.7% | 15.7% | -9.7% | 0.048 | 0.130 | 1640 | 0 |
+| `sma_trend_slope` | 16.8% | 15.5% | -12.6% | 0.094 | 0.151 | 2684 | 0 |
+| `sma_trend_fast_slow` | 16.6% | 13.9% | -15.4% | 0.110 | 0.187 | 2674 | 0 |
+| `donchian_trend` | 6.0% | 4.9% | -3.8% | 0.300 | 0.429 | 635 | 0 |
+| `donchian_trend_vol_filter` | 4.4% | 3.9% | -2.4% | 0.092 | 0.315 | 473 | 0 |
 | `sma_trend_rsi_filter` | -5.2% | -5.7% | -16.8% | 0.036 | 0.097 | 3 | 0 |
 
 ## Consistent winners (positive in every run seen)
 
 | strategy | runs | positive | mean holdout | worst holdout | mean DSR | assets+ |
 |---|---|---|---|---|---|---|
-| `sma_trend_period50` | 233 | 233 | 50.2% | 23.2% | 0.176 | 9.4 |
-| `sma_trend_period100` | 233 | 233 | 47.9% | 17.9% | 0.056 | 9.3 |
-| `sma_trend_vol_filter_period100_vol_lookback30_vol_max_pct4.0` | 233 | 233 | 47.5% | 18.0% | 0.350 | 9.7 |
-| `sma_trend_period200` | 233 | 233 | 46.8% | 28.1% | 0.129 | 9.0 |
-| `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0` | 233 | 233 | 45.7% | 27.4% | 0.345 | 8.0 |
-| `sma_trend_vol_filter_period100_vol_lookback30_vol_max_pct3.0` | 233 | 233 | 45.5% | 24.5% | 0.369 | 9.3 |
-| `sma_trend_period175` | 233 | 233 | 44.7% | 25.7% | 0.100 | 9.4 |
-| `sma_trend_vol_filter_period175_vol_lookback30_vol_max_pct4.0` | 233 | 233 | 44.4% | 25.5% | 0.374 | 8.5 |
-| `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct3.0` | 233 | 233 | 42.6% | 25.0% | 0.087 | 9.0 |
-| `sma_trend_efficiency_period200_er_n30_er_min0.2` | 230 | 230 | 40.2% | 26.2% | 0.137 | 9.0 |
+| `sma_trend_period50` | 234 | 234 | 50.3% | 23.2% | 0.176 | 9.4 |
+| `sma_trend_period100` | 234 | 234 | 48.1% | 17.9% | 0.056 | 9.3 |
+| `sma_trend_vol_filter_period100_vol_lookback30_vol_max_pct4.0` | 234 | 234 | 47.7% | 18.0% | 0.350 | 9.7 |
+| `sma_trend_period200` | 234 | 234 | 46.9% | 28.1% | 0.129 | 9.0 |
+| `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0` | 234 | 234 | 45.8% | 27.4% | 0.345 | 8.0 |
+| `sma_trend_vol_filter_period100_vol_lookback30_vol_max_pct3.0` | 234 | 234 | 45.6% | 24.5% | 0.369 | 9.3 |
+| `sma_trend_period175` | 234 | 234 | 44.8% | 25.7% | 0.100 | 9.4 |
+| `sma_trend_vol_filter_period175_vol_lookback30_vol_max_pct4.0` | 234 | 234 | 44.5% | 25.5% | 0.374 | 8.6 |
+| `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct3.0` | 234 | 234 | 42.7% | 25.0% | 0.087 | 9.0 |
+| `sma_trend_efficiency_period200_er_n30_er_min0.2` | 231 | 231 | 40.3% | 26.2% | 0.137 | 9.0 |
 
 ## Repeat overfits
 
@@ -60,13 +60,13 @@
 
 ## What to try next
 
-- KEEP: `sma_trend_period50` was positive in 233/233 runs (mean holdout 50.2%, worst 23.2%, mean DSR 0.176)
-- KEEP: `sma_trend_period100` was positive in 233/233 runs (mean holdout 47.9%, worst 17.9%, mean DSR 0.056)
-- KEEP: `sma_trend_vol_filter_period100_vol_lookback30_vol_max_pct4.0` was positive in 233/233 runs (mean holdout 47.5%, worst 18.0%, mean DSR 0.350)
-- KEEP: `sma_trend_period200` was positive in 233/233 runs (mean holdout 46.8%, worst 28.1%, mean DSR 0.129)
-- KEEP: `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0` was positive in 233/233 runs (mean holdout 45.7%, worst 27.4%, mean DSR 0.345)
-- FAMILY `sma_trend` has the best median holdout CAGR (33.8%) - add more parameters to it
+- KEEP: `sma_trend_period50` was positive in 234/234 runs (mean holdout 50.3%, worst 23.2%, mean DSR 0.176)
+- KEEP: `sma_trend_period100` was positive in 234/234 runs (mean holdout 48.1%, worst 17.9%, mean DSR 0.056)
+- KEEP: `sma_trend_vol_filter_period100_vol_lookback30_vol_max_pct4.0` was positive in 234/234 runs (mean holdout 47.7%, worst 18.0%, mean DSR 0.350)
+- KEEP: `sma_trend_period200` was positive in 234/234 runs (mean holdout 46.9%, worst 28.1%, mean DSR 0.129)
+- KEEP: `sma_trend_vol_filter_period200_vol_lookback30_vol_max_pct4.0` was positive in 234/234 runs (mean holdout 45.8%, worst 27.4%, mean DSR 0.345)
+- FAMILY `sma_trend` has the best median holdout CAGR (33.9%) - add more parameters to it
 - FAMILY `sma_trend_vol_filter` has the best median holdout CAGR (24.1%) - add more parameters to it
-- FAMILY `sma_trend_efficiency` has the best median holdout CAGR (23.7%) - add more parameters to it
-- FAMILY `ema_trend` has the best median holdout CAGR (19.8%) - add more parameters to it
+- FAMILY `sma_trend_efficiency` has the best median holdout CAGR (23.8%) - add more parameters to it
+- FAMILY `ema_trend` has the best median holdout CAGR (19.9%) - add more parameters to it
 
